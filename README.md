@@ -4,7 +4,7 @@
 
 A full stack (MERN) web application for running online conferences end to end: organizers create conferences and agendas, speakers manage and present their sessions, and attendees register, join live sessions with chat, Q&A and polls, give feedback and download verifiable certificates.
 
-Built by **Nicolus Chaudhary** (Regd. No. 324106410069, B.Tech CS&SE, Andhra University College of Engineering) as the project for the Full Stack Web Development internship at Innovate Intern (03 Aug 2026 – 16 Oct 2026).
+Built by **Chakra Bist** ([@chakra09](https://github.com/chakra09)) as a full stack web development project.
 
 ---
 

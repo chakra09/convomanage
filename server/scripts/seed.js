@@ -34,7 +34,7 @@ async function session(conf, title, type, start, minutes, speakers = []) {
   const org = await user('Ananya Rao', 'organizer@convomanage.local', 'organizer', { organization: 'Dept. of CS&SE' });
   const sp1 = await user('Rahul Verma', 'speaker@convomanage.local', 'speaker', { bio: 'Full stack developer and Socket.IO enthusiast.' });
   const sp2 = await user('Priya Nair', 'priya@convomanage.local', 'speaker', { bio: 'Cloud architect.' });
-  const att = await user('Nicolus Chaudhary', 'attendee@convomanage.local', 'attendee', { organization: 'Andhra University' });
+  const att = await user('Chakra Bist', 'attendee@convomanage.local', 'attendee', { organization: 'Andhra University' });
   const others = [];
   for (const [n, e] of [['Meera Joshi', 'meera'], ['Aditya Kumar', 'aditya'], ['Farhan Ali', 'farhan'], ['Divya Menon', 'divya']]) {
     others.push(await user(n, `${e}@convomanage.local`, 'attendee', e === 'farhan' ? { requestedRole: 'organizer' } : {}));
