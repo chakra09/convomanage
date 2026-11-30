@@ -1,0 +1,15 @@
+module.exports = {
+  User: require('./User'),
+  Conference: require('./Conference'),
+  Session: require('./Session'),
+  Registration: require('./Registration'),
+  Attendance: require('./Attendance'),
+  Question: require('./Question'),
+  Poll: require('./Poll'),
+  ChatMessage: require('./ChatMessage'),
+  Feedback: require('./Feedback'),
+  Certificate: require('./Certificate'),
+  Notification: require('./Notification'),
+  AuditLog: require('./AuditLog'),
+  Counter: require('./Counter'),
+};
