@@ -26,7 +26,7 @@ async function session(conf, title, type, start, minutes, speakers = []) {
   });
 }
 
-(async () => {
+async function seed() {
   await connectDB();
   await Promise.all(Object.values(M).map((Model) => Model.deleteMany({})));
 
@@ -77,4 +77,7 @@ async function session(conf, title, type, start, minutes, speakers = []) {
   console.log(`\nSeeded demo data. All accounts use the password: ${PASSWORD}`);
   console.table([admin, org, sp1, att].map((u) => ({ role: u.role, email: u.email })));
   await mongoose.disconnect();
-})().catch((e) => { console.error(e); process.exit(1); });
+}
+
+module.exports = seed;
+if (require.main === module) seed().catch((e) => { console.error(e); process.exit(1); });
